@@ -1,0 +1,20 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Import Database",
+			"type": "shell",
+			"command": "mysql -u root -p\"\" pengaduan_masyarakat < pengaduan_masyarakat.sql"
+		},
+		{
+			"label": "Import Database to New DB",
+			"type": "shell",
+			"command": "Get-Content pengaduan_masyarakat.sql | mysql -u root pengaduan_masyarakat1"
+		},
+		{
+			"label": "Import Database with Full Path",
+			"type": "shell",
+			"command": "Get-Content pengaduan_masyarakat.sql | C:\\laragon\\bin\\mysql\\mysql-8.0.30-win32\\bin\\mysql.exe -u root pengaduan_masyarakat1"
+		}
+	]
+}
